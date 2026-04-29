@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my dj web</title>
+</head>
+<body>
+
+<header>
+  <h1>TOMMY DJ</h1>
+</header>
+<nav>
+  <a href="#">Inicio</a>
+  <button id="contacto-btn" onclick="toggleNumero()">Contacto</button>
+  <span id="numero-tel" style="display:none; font-weight:bold;"> 3572-595535</span>
+</nav>
+<section>
+  <h2>PRINCIPAl</h2>
+  <h3>Me llamo tomas suarez y soy dj, me gusta la electronica</h3>
+  <img src="./imagenes/tommy dj.png" alt="logo" width="300">
+  <h2>SECUNDARIA</h2>
+  <p>DJ TECH HOUSE/CACHENGUE</p>
+  <a href="https://www.beatport.com/es/genre/tech-house/11" target="_blank">Escuchame en beatport</a>
+</section>
+<footer>
+  <p>© 2026</p>
+</footer>
+
+<script>
+  function toggleNumero() {
+    const num = document.getElementById('numero-tel');
+    num.style.display = num.style.display === 'none' ? 'inline' : 'none';
+  }
+</script>
